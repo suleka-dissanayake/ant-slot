@@ -13,7 +13,7 @@ npm install
 npm run dev
 
 ```
-Fixed seeds: every table in the report is reproduced by these scripts. Needs about 4 GB RAM, one CPU core is enough.
+Fixed seeds: every table in the report is reproduced by these scripts. System requirements are ideal.
 
 ## Files
 
