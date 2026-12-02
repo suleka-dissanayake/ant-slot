@@ -9,11 +9,9 @@ five baselines/ablations, and a static HTML dashboard of the results. All demand
 
 ## Run it
 ```
-pip install -r requirements.txt
-python run_demo.py --scenario S2            # ~1 min, prints a comparison table (use S1..S4, --seeds N)
-python experiments.py                       # all scenarios x 5 seeds -> results.json (~6 min)
-python tune.py ; python sens.py ; python forecast_exp.py
-python make_dashboard.py ; python make_figs.py ; python make_report.py
+npm install
+npm run dev
+
 ```
 Fixed seeds: every table in the report is reproduced by these scripts. Needs about 4 GB RAM, one CPU core is enough.
 
