@@ -1,4 +1,4 @@
-# AntSlot — Round 2 prototype (Team SoloPower, NEXUS 2026 Ideathon)
+# AntSlot
 
 **Prototype link (dashboard, view only, no login):** PASTE_YOUR_DASHBOARD_LINK_HERE
 Login details: none required.
@@ -13,11 +13,10 @@ npm install
 npm run dev
 
 ```
-Fixed seeds: every table in the report is reproduced by these scripts. System requirements are ideal.
+Fixed seeds: every table in the report is reproduced by these scripts. Needs about 4 GB RAM, one CPU core is enough.
 
 ## Files
 
-
-## Headline (honest) result
+## Headline result
 AntSlot cuts travel per order line by 2.7–6.1% vs static ABC (target was 15%) and 1.6–2.8% vs budgeted greedy; net labour positive
 in all four scenarios at 3 min/move; most of the gain comes from the co-order (affinity) trail. See the technical report.
