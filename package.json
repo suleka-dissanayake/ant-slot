@@ -1,0 +1,30 @@
+{
+  "name": "antslot-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AntSlot - pheromone-guided dynamic slotting (NEXUS 2026 Ideathon Round 2, Team SoloPower)",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "server": "node server/index.js",
+    "seed": "node server/seed.js",
+    "build": "vite build",
+    "build:static": "vite build --config vite.static.config.js",
+    "benchmark": "node scripts/benchmark.js",
+    "test": "node scripts/test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^7.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "mongo-mock": "^4.2.0",
+    "tailwindcss": "^4.0.0",
+    "vite": "^7.0.0",
+    "vite-plugin-singlefile": "^2.0.0"
+  }
+}
