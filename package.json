@@ -1,20 +1,9 @@
 {
   "name": "antslot-app",
-  "version": "1.0.0",
   "private": true,
-  "description": "AntSlot - pheromone-guided dynamic slotting (NEXUS 2026 Ideathon Round 2, Team SoloPower)",
-  "homepage": "https://github.com/suleka-dissanayake/ant-slot#readme",
-  "bugs": {
-    "url": "https://github.com/suleka-dissanayake/ant-slot/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/suleka-dissanayake/ant-slot.git"
-  },
-  "license": "ISC",
-  "author": "",
+  "version": "1.0.0",
   "type": "module",
-  "main": "vite.config.js",
+  "description": "AntSlot - pheromone-guided dynamic slotting (NEXUS 2026 Ideathon Round 2, Team SoloPower)",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "server": "node server/index.js",
