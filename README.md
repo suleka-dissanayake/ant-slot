@@ -1,5 +1,7 @@
 # AntSlot — Round 2 prototype (Team SoloPower, NEXUS 2026 Ideathon)
 
+**Hosted prototype link (opens in a browser, nothing to install):** https://claude.ai/artifact/LwRaHhg9889snmYEpuYjyr
+
 **Login details (demo accounts, password `demo1234`)**
 | Role | Email | Can do |
 |---|---|---|
