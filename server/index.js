@@ -1,7 +1,7 @@
 import express from "express";
 import path from "node:path";
 import { Worker } from "node:worker_threads";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { ObjectId } from "mongodb";
 import { connect } from "./db.js";
 import { sign, check, verify } from "./auth.js";
@@ -67,7 +67,7 @@ export async function createApp(db) {
   app.use(express.static(dist)); app.get(/^\/(?!api).*/, (_q, r) => r.sendFile(path.join(dist, "index.html"), (e) => e && r.status(404).send("Run `npm run build` or use `npm run dev`")));
   return app;
 }
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const { db } = await connect(); const app = await createApp(db); const port = process.env.PORT || 3001;
   app.listen(port, () => console.log(`AntSlot API + app on http://localhost:${port}`));
 }
